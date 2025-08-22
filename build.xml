@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="NetBeans_MySQL_Homepage_WithUser" default="default" basedir=".">
+    <description>Builds, tests, and runs the project NetBeans_MySQL_Homepage_WithUser.</description>
+    <import file="nbproject/build-impl.xml"/>
+</project>
